@@ -1,0 +1,26 @@
+# Ignore Python virtual environment
+env/
+venv/
+
+# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# VS Code settings (optional)
+.vscode/
+
+# Mac system files (if on macOS)
+.DS_Store
+
+# Log files
+*.log
+
+# Environment variable files
+.env
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Node modules (if using Node.js too)
+node_modules/

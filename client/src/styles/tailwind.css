@@ -1,0 +1,414 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* -----------------------------------
+   Custom Tailwind Component Classes
+----------------------------------- */
+
+/* Navigation Components */
+.nav-link {
+  @apply text-gray-600 dark:text-gray-300 hover:text-gray-900 dark:hover:text-white px-3 py-2 rounded-md text-sm font-medium transition-colors duration-200;
+}
+
+.nav-link-active {
+  @apply bg-blue-100 dark:bg-blue-900 text-blue-700 dark:text-blue-200;
+}
+
+/* Layout Components */
+.page-container {
+  @apply min-h-screen flex flex-col bg-gray-50 dark:bg-gray-900;
+}
+
+.content-wrapper {
+  @apply flex-1 flex;
+}
+
+.main-content {
+  @apply flex-1 overflow-x-hidden;
+}
+
+/* Modal Components */
+.modal-overlay {
+  @apply fixed inset-0 bg-gray-600 bg-opacity-50 overflow-y-auto h-full w-full z-50;
+}
+
+.modal-container {
+  @apply relative top-20 mx-auto p-5 border w-full max-w-md shadow-lg rounded-md bg-white dark:bg-gray-800;
+}
+
+.modal-header {
+  @apply flex items-center justify-between p-4 border-b border-gray-200 dark:border-gray-700;
+}
+
+.modal-body {
+  @apply p-6;
+}
+
+.modal-footer {
+  @apply flex justify-end space-x-3 p-4 border-t border-gray-200 dark:border-gray-700;
+}
+
+/* Form Components */
+.form-group {
+  @apply mb-4;
+}
+
+.form-label {
+  @apply block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2;
+}
+
+.form-error {
+  @apply text-red-600 dark:text-red-400 text-sm mt-1;
+}
+
+.form-help {
+  @apply text-gray-500 dark:text-gray-400 text-sm mt-1;
+}
+
+/* Alert Components */
+.alert {
+  @apply p-4 rounded-md border-l-4 mb-4;
+}
+
+.alert-info {
+  @apply bg-blue-50 dark:bg-blue-900 border-blue-400 text-blue-700 dark:text-blue-200;
+}
+
+.alert-success {
+  @apply bg-green-50 dark:bg-green-900 border-green-400 text-green-700 dark:text-green-200;
+}
+
+.alert-warning {
+  @apply bg-yellow-50 dark:bg-yellow-900 border-yellow-400 text-yellow-700 dark:text-yellow-200;
+}
+
+.alert-error {
+  @apply bg-red-50 dark:bg-red-900 border-red-400 text-red-700 dark:text-red-200;
+}
+
+/* Dropdown Components */
+.dropdown {
+  @apply relative inline-block text-left;
+}
+
+.dropdown-menu {
+  @apply origin-top-right absolute right-0 mt-2 w-56 rounded-md shadow-lg bg-white dark:bg-gray-800 ring-1 ring-black ring-opacity-5 focus:outline-none z-50;
+}
+
+.dropdown-item {
+  @apply block px-4 py-2 text-sm text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 hover:text-gray-900 dark:hover:text-white cursor-pointer;
+}
+
+.dropdown-divider {
+  @apply border-t border-gray-200 dark:border-gray-600 my-1;
+}
+
+/* Toast/Notification Components */
+.toast {
+  @apply max-w-sm w-full bg-white dark:bg-gray-800 shadow-lg rounded-lg pointer-events-auto ring-1 ring-black ring-opacity-5;
+}
+
+.toast-header {
+  @apply flex items-center justify-between p-4;
+}
+
+.toast-body {
+  @apply p-4;
+}
+
+/* Tab Components */
+.tab-list {
+  @apply border-b border-gray-200 dark:border-gray-700;
+}
+
+.tab-button {
+  @apply py-2 px-4 text-sm font-medium text-gray-500 dark:text-gray-400 hover:text-gray-700 dark:hover:text-gray-300 border-b-2 border-transparent hover:border-gray-300 dark:hover:border-gray-600;
+}
+
+.tab-button-active {
+  @apply text-blue-600 dark:text-blue-400 border-blue-500;
+}
+
+.tab-panel {
+  @apply mt-6;
+}
+
+/* Skeleton Loading Components */
+.skeleton {
+  @apply animate-pulse bg-gray-300 dark:bg-gray-700 rounded;
+}
+
+.skeleton-text {
+  @apply skeleton h-4 mb-2;
+}
+
+.skeleton-title {
+  @apply skeleton h-6 mb-4;
+}
+
+.skeleton-avatar {
+  @apply skeleton w-10 h-10 rounded-full;
+}
+
+.skeleton-button {
+  @apply skeleton h-10 w-24 rounded-md;
+}
+
+/* Data Display Components */
+.stat-card {
+  @apply bg-white dark:bg-gray-800 rounded-lg shadow p-6 border border-gray-200 dark:border-gray-700;
+}
+
+.stat-value {
+  @apply text-3xl font-bold text-gray-900 dark:text-white;
+}
+
+.stat-label {
+  @apply text-gray-600 dark:text-gray-400 text-sm;
+}
+
+.stat-change {
+  @apply text-sm font-medium;
+}
+
+.stat-change-positive {
+  @apply text-green-600 dark:text-green-400;
+}
+
+.stat-change-negative {
+  @apply text-red-600 dark:text-red-400;
+}
+
+/* List Components */
+.list-item {
+  @apply flex items-center justify-between p-4 border-b border-gray-200 dark:border-gray-700 last:border-b-0;
+}
+
+.list-item-content {
+  @apply flex-1 min-w-0;
+}
+
+.list-item-title {
+  @apply font-medium text-gray-900 dark:text-white;
+}
+
+.list-item-subtitle {
+  @apply text-sm text-gray-500 dark:text-gray-400;
+}
+
+.list-item-meta {
+  @apply text-sm text-gray-500 dark:text-gray-400;
+}
+
+/* Avatar Components */
+.avatar {
+  @apply inline-block rounded-full overflow-hidden;
+}
+
+.avatar-xs {
+  @apply w-6 h-6;
+}
+
+.avatar-sm {
+  @apply w-8 h-8;
+}
+
+.avatar-md {
+  @apply w-10 h-10;
+}
+
+.avatar-lg {
+  @apply w-12 h-12;
+}
+
+.avatar-xl {
+  @apply w-16 h-16;
+}
+
+/* Empty State Components */
+.empty-state {
+  @apply text-center py-12;
+}
+
+.empty-state-icon {
+  @apply text-6xl mb-4;
+}
+
+.empty-state-title {
+  @apply text-xl font-medium text-gray-900 dark:text-white mb-2;
+}
+
+.empty-state-description {
+  @apply text-gray-600 dark:text-gray-400 mb-6;
+}
+
+/* Breadcrumb Components */
+.breadcrumb {
+  @apply flex items-center space-x-2 text-sm text-gray-500 dark:text-gray-400;
+}
+
+.breadcrumb-item {
+  @apply hover:text-blue-600 dark:hover:text-blue-400;
+}
+
+.breadcrumb-separator {
+  @apply text-gray-300 dark:text-gray-600;
+}
+
+/* Code Display Components */
+.code-block {
+  @apply bg-gray-900 dark:bg-gray-950 text-gray-100 p-4 rounded-md overflow-x-auto;
+}
+
+.code-inline {
+  @apply bg-gray-100 dark:bg-gray-800 text-gray-900 dark:text-gray-100 px-1 py-0.5 rounded text-sm font-mono;
+}
+
+/* Timeline Components */
+.timeline {
+  @apply relative;
+}
+.timeline::before {
+  content: '';
+  @apply absolute left-4 top-0 bottom-0 w-0.5 bg-gray-300 dark:bg-gray-600;
+}
+
+.timeline-item {
+  @apply relative pl-10 pb-8;
+}
+
+.timeline-marker {
+  @apply absolute left-0 top-1 w-8 h-8 bg-white dark:bg-gray-800 border-2 border-blue-500 rounded-full flex items-center justify-center;
+}
+
+.timeline-content {
+  @apply ml-4;
+}
+
+/* Pagination Components */
+.pagination {
+  @apply flex items-center justify-center space-x-2;
+}
+
+.pagination-item {
+  @apply px-3 py-2 text-sm font-medium text-gray-500 dark:text-gray-400 hover:text-gray-700 dark:hover:text-gray-300 border border-gray-300 dark:border-gray-600 rounded-md;
+}
+
+.pagination-item-active {
+  @apply text-blue-600 dark:text-blue-400 border-blue-500 bg-blue-50 dark:bg-blue-900;
+}
+
+.pagination-item-disabled {
+  @apply opacity-50 cursor-not-allowed;
+}
+
+/* -----------------------------------
+   Utilities
+----------------------------------- */
+
+/* Text Utilities */
+.text-gradient {
+  @apply bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent;
+}
+
+/* Background Utilities */
+.bg-gradient-primary {
+  @apply bg-gradient-to-r from-blue-500 to-purple-600;
+}
+.bg-gradient-success {
+  @apply bg-gradient-to-r from-green-500 to-blue-500;
+}
+.bg-gradient-warning {
+  @apply bg-gradient-to-r from-yellow-500 to-orange-500;
+}
+.bg-gradient-danger {
+  @apply bg-gradient-to-r from-red-500 to-pink-500;
+}
+
+/* Glass Morphism */
+.glass {
+  backdrop-filter: blur(10px);
+  @apply bg-white bg-opacity-20 border border-white border-opacity-20;
+}
+
+.glass-dark {
+  backdrop-filter: blur(10px);
+  @apply bg-gray-800 bg-opacity-20 border border-gray-700 border-opacity-20;
+}
+
+/* Hover Effects */
+.hover-lift {
+  @apply transition-transform duration-200 hover:scale-105;
+}
+
+.hover-glow {
+  @apply transition-shadow duration-200 hover:shadow-2xl hover:shadow-blue-500/25;
+}
+
+/* Focus Ring Utilities */
+.focus-ring-primary {
+  @apply focus:ring-2 focus:ring-blue-500 focus:ring-offset-2 dark:focus:ring-offset-gray-800;
+}
+
+.focus-ring-success {
+  @apply focus:ring-2 focus:ring-green-500 focus:ring-offset-2 dark:focus:ring-offset-gray-800;
+}
+
+.focus-ring-warning {
+  @apply focus:ring-2 focus:ring-yellow-500 focus:ring-offset-2 dark:focus:ring-offset-gray-800;
+}
+
+.focus-ring-danger {
+  @apply focus:ring-2 focus:ring-red-500 focus:ring-offset-2 dark:focus:ring-offset-gray-800;
+}
+
+/* Safe Area Utilities */
+.pt-safe {
+  padding-top: env(safe-area-inset-top);
+}
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+.pl-safe {
+  padding-left: env(safe-area-inset-left);
+}
+.pr-safe {
+  padding-right: env(safe-area-inset-right);
+}
+
+/* Container Query Utilities */
+.container-xs {
+  container-type: inline-size;
+  @apply w-full;
+}
+.container-sm {
+  container-type: inline-size;
+  @apply max-w-2xl;
+}
+.container-md {
+  container-type: inline-size;
+  @apply max-w-4xl;
+}
+.container-lg {
+  container-type: inline-size;
+  @apply max-w-6xl;
+}
+.container-xl {
+  container-type: inline-size;
+  @apply max-w-7xl;
+}
+
+/* Debug Utilities */
+.debug-red {
+  @apply border border-red-500;
+}
+.debug-blue {
+  @apply border border-blue-500;
+}
+.debug-green {
+  @apply border border-green-500;
+}
+.debug-yellow {
+  @apply border border-yellow-500;
+}
